@@ -7,4 +7,6 @@ This lab involved configuring a DHCP server on a linux box and assigning an addr
 <img width="521" height="80" alt="image" src="https://github.com/user-attachments/assets/d2243a12-73e5-4615-a56f-3df0e0dbd9ca" />
 
 ## Troubleshooting - Kali Linux Command
+* We had an issue with getting the DHCP Server installed on the Kali box. The command below helped us get the key properly, which allowed us to properly install the server: `wget -q -O - https://archive.kali.org/archive-key.asc | sudo apt-key add -`
+
 * We had an issue with routing traffic from the DHCP Server to the client. We were able to address this issue by adding a route to the server using the following command: `sudo ip route add 192.168.3.0/24 via 192.168.1.1`
