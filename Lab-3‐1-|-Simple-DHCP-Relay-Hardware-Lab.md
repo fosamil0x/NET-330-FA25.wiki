@@ -1,4 +1,4 @@
-# DHCP Lab
+# DHCP Hardware Lab
 ## Overview
 This lab involved configuring a DHCP server on a linux box and assigning an address to a laptop on another machine. We used 2 Kali boxes on bootable thumbdrives, 2 switches, 1 router, and cables. 
 
