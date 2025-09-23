@@ -1,4 +1,4 @@
-# Small Enterprise Network -> Packet Tracer Lab
+# Small Enterprise Network | Putting it all Together
 ## Overview
 This lab involved configuring multilayer switches and PCs to mimic a small enterprise. The switches had multiple VLANs that were meant to connect with one another. It was pretty similar to last weeks lab, just with adding in a DNS server and web servers.
 
