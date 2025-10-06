@@ -3,7 +3,7 @@
 This lab was also pretty straight forward. For this lab, I configured the topology below so that the private address PC's (on the 192.168.0.0/24 network) will all use 30.0.0.120 as their (shared) Public IP address.
 <img width="582" height="319" alt="image" src="https://github.com/user-attachments/assets/93360110-aa8b-4953-b0f7-4216d69bb1a3" />
 
-###Configure PAT on Router 1
+### Configure PAT on Router 1
 1. Define "Inside" and "Outside" interfaces
 2. Create Address Pool named "test" for the Public IP addresses that 192.168 clients can use. It only has 1 IP in the pool (30.0.0.120). The IP Addresses below define the range of the pool.
 ```
